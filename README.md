@@ -1,7 +1,6 @@
 # dead-code-finder
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-dead-code-finder)](https://pypi.org/project/trysac-dead-code-finder/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-dead-code-finder)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u278-dead-code-finder/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u278-dead-code-finder/actions/workflows/ci.yml)
 
 Find dead Python code with ast across a set of modules: unused imports, functions, classes and methods, plus unreachable statements, with confidence scores
@@ -12,10 +11,12 @@ Python projects accumulate functions nobody calls and imports nobody uses, which
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-dead-code-finder
+pip install "git+https://github.com/Trysac/u278-dead-code-finder"
 # or
-uv add trysac-dead-code-finder
+uv add "git+https://github.com/Trysac/u278-dead-code-finder"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
