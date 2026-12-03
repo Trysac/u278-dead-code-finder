@@ -57,6 +57,10 @@ Errors and limits: `DeadCodeError(code)` has code `invalid_path` or `too_many_fi
 
 CLI: `dead-code-finder PATH... [--min-confidence N] [--whitelist PATTERN] [--json]`. It exits 0 with no findings at or above the threshold, 1 with findings, and 2 on usage, path or read errors.
 
+## Agent skill
+
+The folder [`skill/dead-code-finder/`](skill/dead-code-finder/SKILL.md) packages the same rules as an Agent Skill (`SKILL.md`) for Claude Code, Codex and Cursor. Copy it into your agent's skills directory. It runs on its own: `scripts/dead_code_scan.py` is a standalone, standard-library copy of the scanner, so nothing needs to be installed. It scans Python source files only, makes no network calls and never imports or runs the scanned code.
+
 ## Why not vulture
 
 Vulture is the common whole-program alternative. This utility uses a smaller documented rule set with explicit per-kind confidence, credits string references and `__all__`, and exposes a pure `scan_sources` API for tests and tooling.

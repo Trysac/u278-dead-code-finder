@@ -14,4 +14,5 @@
 
 ## Optional
 
+- [Agent skill](skill/dead-code-finder/SKILL.md): SKILL.md with rules and a standalone scanner script
 - [Architecture](docs/ARCHITECTURE.md): internal helpers and public API boundary
